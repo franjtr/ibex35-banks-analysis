@@ -1,0 +1,1121 @@
+financial_year,company,ticker,metric_name,amount
+2025,Santander,SAN.MC,Treasury Shares Number,11077291.0
+2024,Santander,SAN.MC,Treasury Shares Number,15529459.0
+2023,Santander,SAN.MC,Treasury Shares Number,297815673.0
+2022,Santander,SAN.MC,Treasury Shares Number,
+2021,Santander,SAN.MC,Treasury Shares Number,277591940.0
+2025,BBVA,BBVA.MC,Treasury Shares Number,17608508.0
+2024,BBVA,BBVA.MC,Treasury Shares Number,6666856.0
+2023,BBVA,BBVA.MC,Treasury Shares Number,4386625.0
+2022,BBVA,BBVA.MC,Treasury Shares Number,5485414.0
+2021,BBVA,BBVA.MC,Treasury Shares Number,
+2025,CaixaBank,CABK.MC,Treasury Shares Number,16410108.0
+2024,CaixaBank,CABK.MC,Treasury Shares Number,57122604.0
+2023,CaixaBank,CABK.MC,Treasury Shares Number,135005666.0
+2022,CaixaBank,CABK.MC,Treasury Shares Number,7676276.0
+2025,Santander,SAN.MC,Ordinary Shares Number,14678242211.0
+2024,Santander,SAN.MC,Ordinary Shares Number,15136962863.0
+2023,Santander,SAN.MC,Ordinary Shares Number,15886330386.0
+2022,Santander,SAN.MC,Ordinary Shares Number,16794401584.0
+2021,Santander,SAN.MC,Ordinary Shares Number,
+2025,BBVA,BBVA.MC,Ordinary Shares Number,5691360192.0
+2024,BBVA,BBVA.MC,Ordinary Shares Number,5756618609.0
+2023,BBVA,BBVA.MC,Ordinary Shares Number,5837940380.0
+2022,BBVA,BBVA.MC,Ordinary Shares Number,6024631150.0
+2021,BBVA,BBVA.MC,Ordinary Shares Number,
+2025,CaixaBank,CABK.MC,Ordinary Shares Number,7008110581.0
+2024,CaixaBank,CABK.MC,Ordinary Shares Number,7117815242.0
+2023,CaixaBank,CABK.MC,Ordinary Shares Number,7367125953.0
+2022,CaixaBank,CABK.MC,Ordinary Shares Number,7494455343.0
+2025,Santander,SAN.MC,Share Issued,14689319502.0
+2024,Santander,SAN.MC,Share Issued,15152492322.0
+2023,Santander,SAN.MC,Share Issued,16184146059.0
+2022,Santander,SAN.MC,Share Issued,16794401584.0
+2021,Santander,SAN.MC,Share Issued,
+2025,BBVA,BBVA.MC,Share Issued,5708968700.0
+2024,BBVA,BBVA.MC,Share Issued,5763285465.0
+2023,BBVA,BBVA.MC,Share Issued,5842327005.0
+2022,BBVA,BBVA.MC,Share Issued,6030116564.0
+2021,BBVA,BBVA.MC,Share Issued,
+2025,CaixaBank,CABK.MC,Share Issued,7024520689.0
+2024,CaixaBank,CABK.MC,Share Issued,7174937846.0
+2023,CaixaBank,CABK.MC,Share Issued,7502131619.0
+2022,CaixaBank,CABK.MC,Share Issued,7502131619.0
+2025,Santander,SAN.MC,Net Debt,145094000000.0
+2024,Santander,SAN.MC,Net Debt,107629000000.0
+2023,Santander,SAN.MC,Net Debt,61684000000.0
+2022,Santander,SAN.MC,Net Debt,21322000000.0
+2021,Santander,SAN.MC,Net Debt,
+2025,BBVA,BBVA.MC,Net Debt,17952000000.0
+2024,BBVA,BBVA.MC,Net Debt,14582000000.0
+2023,BBVA,BBVA.MC,Net Debt,
+2022,BBVA,BBVA.MC,Net Debt,
+2021,BBVA,BBVA.MC,Net Debt,
+2025,CaixaBank,CABK.MC,Net Debt,2150000000.0
+2024,CaixaBank,CABK.MC,Net Debt,3042000000.0
+2023,CaixaBank,CABK.MC,Net Debt,15055000000.0
+2022,CaixaBank,CABK.MC,Net Debt,27960000000.0
+2025,Santander,SAN.MC,Total Debt,326212000000.0
+2024,Santander,SAN.MC,Total Debt,327723000000.0
+2023,Santander,SAN.MC,Total Debt,310979000000.0
+2022,Santander,SAN.MC,Total Debt,282961000000.0
+2021,Santander,SAN.MC,Total Debt,
+2025,BBVA,BBVA.MC,Total Debt,89302000000.0
+2024,BBVA,BBVA.MC,Total Debt,75930000000.0
+2023,BBVA,BBVA.MC,Total Debt,74192000000.0
+2022,BBVA,BBVA.MC,Total Debt,60116000000.0
+2021,BBVA,BBVA.MC,Total Debt,
+2025,CaixaBank,CABK.MC,Total Debt,49488000000.0
+2024,CaixaBank,CABK.MC,Total Debt,54419000000.0
+2023,CaixaBank,CABK.MC,Total Debt,54576000000.0
+2022,CaixaBank,CABK.MC,Total Debt,50090000000.0
+2025,Santander,SAN.MC,Tangible Book Value,85862000000.0
+2024,Santander,SAN.MC,Tangible Book Value,79342000000.0
+2023,Santander,SAN.MC,Tangible Book Value,75552000000.0
+2022,Santander,SAN.MC,Tangible Book Value,70459000000.0
+2021,Santander,SAN.MC,Tangible Book Value,
+2025,BBVA,BBVA.MC,Tangible Book Value,54500000000.0
+2024,BBVA,BBVA.MC,Tangible Book Value,53164000000.0
+2023,BBVA,BBVA.MC,Tangible Book Value,49338000000.0
+2022,BBVA,BBVA.MC,Tangible Book Value,44739000000.0
+2021,BBVA,BBVA.MC,Tangible Book Value,
+2025,CaixaBank,CABK.MC,Tangible Book Value,33241000000.0
+2024,CaixaBank,CABK.MC,Tangible Book Value,31758000000.0
+2023,CaixaBank,CABK.MC,Tangible Book Value,31320000000.0
+2022,CaixaBank,CABK.MC,Tangible Book Value,28651000000.0
+2025,Santander,SAN.MC,Invested Capital,427560000000.0
+2024,Santander,SAN.MC,Invested Capital,424122000000.0
+2023,Santander,SAN.MC,Invested Capital,404002000000.0
+2022,Santander,SAN.MC,Invested Capital,369443000000.0
+2021,Santander,SAN.MC,Invested Capital,
+2025,BBVA,BBVA.MC,Invested Capital,145194000000.0
+2024,BBVA,BBVA.MC,Invested Capital,130117000000.0
+2023,BBVA,BBVA.MC,Invested Capital,124386000000.0
+2022,BBVA,BBVA.MC,Invested Capital,105613000000.0
+2021,BBVA,BBVA.MC,Invested Capital,
+2025,CaixaBank,CABK.MC,Invested Capital,86488000000.0
+2024,CaixaBank,CABK.MC,Invested Capital,89677000000.0
+2023,CaixaBank,CABK.MC,Invested Capital,89223000000.0
+2022,CaixaBank,CABK.MC,Invested Capital,82157000000.0
+2025,Santander,SAN.MC,Net Tangible Assets,85862000000.0
+2024,Santander,SAN.MC,Net Tangible Assets,79342000000.0
+2023,Santander,SAN.MC,Net Tangible Assets,75552000000.0
+2022,Santander,SAN.MC,Net Tangible Assets,70459000000.0
+2021,Santander,SAN.MC,Net Tangible Assets,
+2025,BBVA,BBVA.MC,Net Tangible Assets,54500000000.0
+2024,BBVA,BBVA.MC,Net Tangible Assets,53164000000.0
+2023,BBVA,BBVA.MC,Net Tangible Assets,49338000000.0
+2022,BBVA,BBVA.MC,Net Tangible Assets,44739000000.0
+2021,BBVA,BBVA.MC,Net Tangible Assets,
+2025,CaixaBank,CABK.MC,Net Tangible Assets,33241000000.0
+2024,CaixaBank,CABK.MC,Net Tangible Assets,31758000000.0
+2023,CaixaBank,CABK.MC,Net Tangible Assets,31320000000.0
+2022,CaixaBank,CABK.MC,Net Tangible Assets,28651000000.0
+2025,Santander,SAN.MC,Capital Lease Obligations,1822000000.0
+2024,Santander,SAN.MC,Capital Lease Obligations,2202000000.0
+2023,Santander,SAN.MC,Capital Lease Obligations,2400000000.0
+2022,Santander,SAN.MC,Capital Lease Obligations,2622000000.0
+2021,Santander,SAN.MC,Capital Lease Obligations,
+2025,BBVA,BBVA.MC,Capital Lease Obligations,1463000000.0
+2024,BBVA,BBVA.MC,Capital Lease Obligations,1467000000.0
+2023,BBVA,BBVA.MC,Capital Lease Obligations,1507000000.0
+2022,BBVA,BBVA.MC,Capital Lease Obligations,1398000000.0
+2021,BBVA,BBVA.MC,Capital Lease Obligations,
+2025,CaixaBank,CABK.MC,Capital Lease Obligations,
+2024,CaixaBank,CABK.MC,Capital Lease Obligations,
+2023,CaixaBank,CABK.MC,Capital Lease Obligations,
+2022,CaixaBank,CABK.MC,Capital Lease Obligations,
+2025,Santander,SAN.MC,Common Stock Equity,103170000000.0
+2024,Santander,SAN.MC,Common Stock Equity,98601000000.0
+2023,Santander,SAN.MC,Common Stock Equity,95423000000.0
+2022,Santander,SAN.MC,Common Stock Equity,89104000000.0
+2021,Santander,SAN.MC,Common Stock Equity,
+2025,BBVA,BBVA.MC,Common Stock Equity,57355000000.0
+2024,BBVA,BBVA.MC,Common Stock Equity,55654000000.0
+2023,BBVA,BBVA.MC,Common Stock Equity,51701000000.0
+2022,BBVA,BBVA.MC,Common Stock Equity,46895000000.0
+2021,BBVA,BBVA.MC,Common Stock Equity,
+2025,CaixaBank,CABK.MC,Common Stock Equity,38510000000.0
+2024,CaixaBank,CABK.MC,Common Stock Equity,36831000000.0
+2023,CaixaBank,CABK.MC,Common Stock Equity,36307000000.0
+2022,CaixaBank,CABK.MC,Common Stock Equity,33675000000.0
+2025,Santander,SAN.MC,Total Capitalization,386753000000.0
+2024,Santander,SAN.MC,Total Capitalization,424122000000.0
+2023,Santander,SAN.MC,Total Capitalization,404002000000.0
+2022,Santander,SAN.MC,Total Capitalization,369443000000.0
+2021,Santander,SAN.MC,Total Capitalization,
+2025,BBVA,BBVA.MC,Total Capitalization,145194000000.0
+2024,BBVA,BBVA.MC,Total Capitalization,130117000000.0
+2023,BBVA,BBVA.MC,Total Capitalization,124386000000.0
+2022,BBVA,BBVA.MC,Total Capitalization,105613000000.0
+2021,BBVA,BBVA.MC,Total Capitalization,
+2025,CaixaBank,CABK.MC,Total Capitalization,86488000000.0
+2024,CaixaBank,CABK.MC,Total Capitalization,89677000000.0
+2023,CaixaBank,CABK.MC,Total Capitalization,89223000000.0
+2022,CaixaBank,CABK.MC,Total Capitalization,82157000000.0
+2025,Santander,SAN.MC,Total Equity Gross Minority Interest,112748000000.0
+2024,Santander,SAN.MC,Total Equity Gross Minority Interest,107327000000.0
+2023,Santander,SAN.MC,Total Equity Gross Minority Interest,104241000000.0
+2022,Santander,SAN.MC,Total Equity Gross Minority Interest,97585000000.0
+2021,Santander,SAN.MC,Total Equity Gross Minority Interest,
+2025,BBVA,BBVA.MC,Total Equity Gross Minority Interest,61796000000.0
+2024,BBVA,BBVA.MC,Total Equity Gross Minority Interest,60013000000.0
+2023,BBVA,BBVA.MC,Total Equity Gross Minority Interest,55265000000.0
+2022,BBVA,BBVA.MC,Total Equity Gross Minority Interest,50518000000.0
+2021,BBVA,BBVA.MC,Total Equity Gross Minority Interest,
+2025,CaixaBank,CABK.MC,Total Equity Gross Minority Interest,38526000000.0
+2024,CaixaBank,CABK.MC,Total Equity Gross Minority Interest,36865000000.0
+2023,CaixaBank,CABK.MC,Total Equity Gross Minority Interest,36339000000.0
+2022,CaixaBank,CABK.MC,Total Equity Gross Minority Interest,33707000000.0
+2025,Santander,SAN.MC,Minority Interest,9578000000.0
+2024,Santander,SAN.MC,Minority Interest,8726000000.0
+2023,Santander,SAN.MC,Minority Interest,8818000000.0
+2022,Santander,SAN.MC,Minority Interest,8481000000.0
+2021,Santander,SAN.MC,Minority Interest,
+2025,BBVA,BBVA.MC,Minority Interest,4441000000.0
+2024,BBVA,BBVA.MC,Minority Interest,4359000000.0
+2023,BBVA,BBVA.MC,Minority Interest,3564000000.0
+2022,BBVA,BBVA.MC,Minority Interest,3623000000.0
+2021,BBVA,BBVA.MC,Minority Interest,
+2025,CaixaBank,CABK.MC,Minority Interest,16000000.0
+2024,CaixaBank,CABK.MC,Minority Interest,34000000.0
+2023,CaixaBank,CABK.MC,Minority Interest,32000000.0
+2022,CaixaBank,CABK.MC,Minority Interest,32000000.0
+2025,Santander,SAN.MC,Stockholders Equity,103170000000.0
+2024,Santander,SAN.MC,Stockholders Equity,98601000000.0
+2023,Santander,SAN.MC,Stockholders Equity,95423000000.0
+2022,Santander,SAN.MC,Stockholders Equity,89104000000.0
+2021,Santander,SAN.MC,Stockholders Equity,
+2025,BBVA,BBVA.MC,Stockholders Equity,57355000000.0
+2024,BBVA,BBVA.MC,Stockholders Equity,55654000000.0
+2023,BBVA,BBVA.MC,Stockholders Equity,51701000000.0
+2022,BBVA,BBVA.MC,Stockholders Equity,46895000000.0
+2021,BBVA,BBVA.MC,Stockholders Equity,
+2025,CaixaBank,CABK.MC,Stockholders Equity,38510000000.0
+2024,CaixaBank,CABK.MC,Stockholders Equity,36831000000.0
+2023,CaixaBank,CABK.MC,Stockholders Equity,36307000000.0
+2022,CaixaBank,CABK.MC,Stockholders Equity,33675000000.0
+2025,Santander,SAN.MC,Other Equity Interest,273000000.0
+2024,Santander,SAN.MC,Other Equity Interest,217000000.0
+2023,Santander,SAN.MC,Other Equity Interest,915000000.0
+2022,Santander,SAN.MC,Other Equity Interest,863000000.0
+2021,Santander,SAN.MC,Other Equity Interest,
+2025,BBVA,BBVA.MC,Other Equity Interest,40000000.0
+2024,BBVA,BBVA.MC,Other Equity Interest,40000000.0
+2023,BBVA,BBVA.MC,Other Equity Interest,40000000.0
+2022,BBVA,BBVA.MC,Other Equity Interest,63000000.0
+2021,BBVA,BBVA.MC,Other Equity Interest,
+2025,CaixaBank,CABK.MC,Other Equity Interest,45000000.0
+2024,CaixaBank,CABK.MC,Other Equity Interest,42000000.0
+2023,CaixaBank,CABK.MC,Other Equity Interest,46000000.0
+2022,CaixaBank,CABK.MC,Other Equity Interest,46000000.0
+2025,Santander,SAN.MC,Gains Losses Not Affecting Retained Earnings,-47204000000.0
+2024,Santander,SAN.MC,Gains Losses Not Affecting Retained Earnings,-44103000000.0
+2023,Santander,SAN.MC,Gains Losses Not Affecting Retained Earnings,-42069000000.0
+2022,Santander,SAN.MC,Gains Losses Not Affecting Retained Earnings,-42061000000.0
+2021,Santander,SAN.MC,Gains Losses Not Affecting Retained Earnings,
+2025,BBVA,BBVA.MC,Gains Losses Not Affecting Retained Earnings,-20509000000.0
+2024,BBVA,BBVA.MC,Gains Losses Not Affecting Retained Earnings,-17075000000.0
+2023,BBVA,BBVA.MC,Gains Losses Not Affecting Retained Earnings,-15191000000.0
+2022,BBVA,BBVA.MC,Gains Losses Not Affecting Retained Earnings,-16019000000.0
+2021,BBVA,BBVA.MC,Gains Losses Not Affecting Retained Earnings,
+2025,CaixaBank,CABK.MC,Gains Losses Not Affecting Retained Earnings,
+2024,CaixaBank,CABK.MC,Gains Losses Not Affecting Retained Earnings,
+2023,CaixaBank,CABK.MC,Gains Losses Not Affecting Retained Earnings,
+2022,CaixaBank,CABK.MC,Gains Losses Not Affecting Retained Earnings,
+2025,Santander,SAN.MC,Other Equity Adjustments,-17179000000.0
+2024,Santander,SAN.MC,Other Equity Adjustments,-16236000000.0
+2023,Santander,SAN.MC,Other Equity Adjustments,-16791000000.0
+2022,Santander,SAN.MC,Other Equity Adjustments,-15994000000.0
+2021,Santander,SAN.MC,Other Equity Adjustments,
+2025,BBVA,BBVA.MC,Other Equity Adjustments,-4581000000.0
+2024,BBVA,BBVA.MC,Other Equity Adjustments,-1825000000.0
+2023,BBVA,BBVA.MC,Other Equity Adjustments,-1254000000.0
+2022,BBVA,BBVA.MC,Other Equity Adjustments,-178000000.0
+2021,BBVA,BBVA.MC,Other Equity Adjustments,
+2025,CaixaBank,CABK.MC,Other Equity Adjustments,
+2024,CaixaBank,CABK.MC,Other Equity Adjustments,
+2023,CaixaBank,CABK.MC,Other Equity Adjustments,
+2022,CaixaBank,CABK.MC,Other Equity Adjustments,
+2025,Santander,SAN.MC,Fixed Assets Revaluation Reserve,0.0
+2024,Santander,SAN.MC,Fixed Assets Revaluation Reserve,0.0
+2023,Santander,SAN.MC,Fixed Assets Revaluation Reserve,0.0
+2022,Santander,SAN.MC,Fixed Assets Revaluation Reserve,0.0
+2021,Santander,SAN.MC,Fixed Assets Revaluation Reserve,
+2025,BBVA,BBVA.MC,Fixed Assets Revaluation Reserve,0.0
+2024,BBVA,BBVA.MC,Fixed Assets Revaluation Reserve,0.0
+2023,BBVA,BBVA.MC,Fixed Assets Revaluation Reserve,0.0
+2022,BBVA,BBVA.MC,Fixed Assets Revaluation Reserve,0.0
+2021,BBVA,BBVA.MC,Fixed Assets Revaluation Reserve,
+2025,CaixaBank,CABK.MC,Fixed Assets Revaluation Reserve,
+2024,CaixaBank,CABK.MC,Fixed Assets Revaluation Reserve,
+2023,CaixaBank,CABK.MC,Fixed Assets Revaluation Reserve,
+2022,CaixaBank,CABK.MC,Fixed Assets Revaluation Reserve,
+2025,Santander,SAN.MC,Foreign Currency Translation Adjustments,-25475000000.0
+2024,Santander,SAN.MC,Foreign Currency Translation Adjustments,-22375000000.0
+2023,Santander,SAN.MC,Foreign Currency Translation Adjustments,-19510000000.0
+2022,Santander,SAN.MC,Foreign Currency Translation Adjustments,-20420000000.0
+2021,Santander,SAN.MC,Foreign Currency Translation Adjustments,
+2025,BBVA,BBVA.MC,Foreign Currency Translation Adjustments,-13340000000.0
+2024,BBVA,BBVA.MC,Foreign Currency Translation Adjustments,-12702000000.0
+2023,BBVA,BBVA.MC,Foreign Currency Translation Adjustments,-11419000000.0
+2022,BBVA,BBVA.MC,Foreign Currency Translation Adjustments,-13078000000.0
+2021,BBVA,BBVA.MC,Foreign Currency Translation Adjustments,
+2025,CaixaBank,CABK.MC,Foreign Currency Translation Adjustments,
+2024,CaixaBank,CABK.MC,Foreign Currency Translation Adjustments,
+2023,CaixaBank,CABK.MC,Foreign Currency Translation Adjustments,
+2022,CaixaBank,CABK.MC,Foreign Currency Translation Adjustments,
+2025,Santander,SAN.MC,Minimum Pension Liabilities,-3896000000.0
+2024,Santander,SAN.MC,Minimum Pension Liabilities,-4404000000.0
+2023,Santander,SAN.MC,Minimum Pension Liabilities,-4324000000.0
+2022,Santander,SAN.MC,Minimum Pension Liabilities,-3945000000.0
+2021,Santander,SAN.MC,Minimum Pension Liabilities,
+2025,BBVA,BBVA.MC,Minimum Pension Liabilities,-1396000000.0
+2024,BBVA,BBVA.MC,Minimum Pension Liabilities,-1067000000.0
+2023,BBVA,BBVA.MC,Minimum Pension Liabilities,-1049000000.0
+2022,BBVA,BBVA.MC,Minimum Pension Liabilities,-760000000.0
+2021,BBVA,BBVA.MC,Minimum Pension Liabilities,
+2025,CaixaBank,CABK.MC,Minimum Pension Liabilities,
+2024,CaixaBank,CABK.MC,Minimum Pension Liabilities,
+2023,CaixaBank,CABK.MC,Minimum Pension Liabilities,
+2022,CaixaBank,CABK.MC,Minimum Pension Liabilities,
+2025,Santander,SAN.MC,Unrealized Gain Loss,-654000000.0
+2024,Santander,SAN.MC,Unrealized Gain Loss,-1088000000.0
+2023,Santander,SAN.MC,Unrealized Gain Loss,-1444000000.0
+2022,Santander,SAN.MC,Unrealized Gain Loss,-1702000000.0
+2021,Santander,SAN.MC,Unrealized Gain Loss,
+2025,BBVA,BBVA.MC,Unrealized Gain Loss,-1192000000.0
+2024,BBVA,BBVA.MC,Unrealized Gain Loss,-1481000000.0
+2023,BBVA,BBVA.MC,Unrealized Gain Loss,-1469000000.0
+2022,BBVA,BBVA.MC,Unrealized Gain Loss,-2003000000.0
+2021,BBVA,BBVA.MC,Unrealized Gain Loss,
+2025,CaixaBank,CABK.MC,Unrealized Gain Loss,
+2024,CaixaBank,CABK.MC,Unrealized Gain Loss,
+2023,CaixaBank,CABK.MC,Unrealized Gain Loss,
+2022,CaixaBank,CABK.MC,Unrealized Gain Loss,
+2025,Santander,SAN.MC,Treasury Stock,96000000.0
+2024,Santander,SAN.MC,Treasury Stock,68000000.0
+2023,Santander,SAN.MC,Treasury Stock,1078000000.0
+2022,Santander,SAN.MC,Treasury Stock,675000000.0
+2021,Santander,SAN.MC,Treasury Stock,
+2025,BBVA,BBVA.MC,Treasury Stock,299000000.0
+2024,BBVA,BBVA.MC,Treasury Stock,66000000.0
+2023,BBVA,BBVA.MC,Treasury Stock,34000000.0
+2022,BBVA,BBVA.MC,Treasury Stock,29000000.0
+2021,BBVA,BBVA.MC,Treasury Stock,
+2025,CaixaBank,CABK.MC,Treasury Stock,145000000.0
+2024,CaixaBank,CABK.MC,Treasury Stock,299000000.0
+2023,CaixaBank,CABK.MC,Treasury Stock,519000000.0
+2022,CaixaBank,CABK.MC,Treasury Stock,25000000.0
+2025,Santander,SAN.MC,Retained Earnings,106060000000.0
+2024,Santander,SAN.MC,Retained Earnings,94900000000.0
+2023,Santander,SAN.MC,Retained Earnings,85190000000.0
+2022,Santander,SAN.MC,Retained Earnings,76307000000.0
+2021,Santander,SAN.MC,Retained Earnings,
+2025,BBVA,BBVA.MC,Retained Earnings,56857000000.0
+2024,BBVA,BBVA.MC,Retained Earnings,50747000000.0
+2023,BBVA,BBVA.MC,Retained Earnings,44256000000.0
+2022,BBVA,BBVA.MC,Retained Earnings,39069000000.0
+2021,BBVA,BBVA.MC,Retained Earnings,
+2025,CaixaBank,CABK.MC,Retained Earnings,24337000000.0
+2024,CaixaBank,CABK.MC,Retained Earnings,21573000000.0
+2023,CaixaBank,CABK.MC,Retained Earnings,19741000000.0
+2022,CaixaBank,CABK.MC,Retained Earnings,16781000000.0
+2025,Santander,SAN.MC,Additional Paid In Capital,36792000000.0
+2024,Santander,SAN.MC,Additional Paid In Capital,40079000000.0
+2023,Santander,SAN.MC,Additional Paid In Capital,44373000000.0
+2022,Santander,SAN.MC,Additional Paid In Capital,46273000000.0
+2021,Santander,SAN.MC,Additional Paid In Capital,
+2025,BBVA,BBVA.MC,Additional Paid In Capital,18469000000.0
+2024,BBVA,BBVA.MC,Additional Paid In Capital,19184000000.0
+2023,BBVA,BBVA.MC,Additional Paid In Capital,19769000000.0
+2022,BBVA,BBVA.MC,Additional Paid In Capital,20856000000.0
+2021,BBVA,BBVA.MC,Additional Paid In Capital,
+2025,CaixaBank,CABK.MC,Additional Paid In Capital,11463000000.0
+2024,CaixaBank,CABK.MC,Additional Paid In Capital,12309000000.0
+2023,CaixaBank,CABK.MC,Additional Paid In Capital,13470000000.0
+2022,CaixaBank,CABK.MC,Additional Paid In Capital,13470000000.0
+2025,Santander,SAN.MC,Capital Stock,7345000000.0
+2024,Santander,SAN.MC,Capital Stock,7576000000.0
+2023,Santander,SAN.MC,Capital Stock,8092000000.0
+2022,Santander,SAN.MC,Capital Stock,8397000000.0
+2021,Santander,SAN.MC,Capital Stock,
+2025,BBVA,BBVA.MC,Capital Stock,2797000000.0
+2024,BBVA,BBVA.MC,Capital Stock,2824000000.0
+2023,BBVA,BBVA.MC,Capital Stock,2861000000.0
+2022,BBVA,BBVA.MC,Capital Stock,2955000000.0
+2021,BBVA,BBVA.MC,Capital Stock,
+2025,CaixaBank,CABK.MC,Capital Stock,7025000000.0
+2024,CaixaBank,CABK.MC,Capital Stock,7175000000.0
+2023,CaixaBank,CABK.MC,Capital Stock,7502000000.0
+2022,CaixaBank,CABK.MC,Capital Stock,7502000000.0
+2025,Santander,SAN.MC,Common Stock,7345000000.0
+2024,Santander,SAN.MC,Common Stock,7576000000.0
+2023,Santander,SAN.MC,Common Stock,8092000000.0
+2022,Santander,SAN.MC,Common Stock,8397000000.0
+2021,Santander,SAN.MC,Common Stock,
+2025,BBVA,BBVA.MC,Common Stock,2797000000.0
+2024,BBVA,BBVA.MC,Common Stock,2824000000.0
+2023,BBVA,BBVA.MC,Common Stock,2861000000.0
+2022,BBVA,BBVA.MC,Common Stock,2955000000.0
+2021,BBVA,BBVA.MC,Common Stock,
+2025,CaixaBank,CABK.MC,Common Stock,7025000000.0
+2024,CaixaBank,CABK.MC,Common Stock,7175000000.0
+2023,CaixaBank,CABK.MC,Common Stock,7502000000.0
+2022,CaixaBank,CABK.MC,Common Stock,7502000000.0
+2025,Santander,SAN.MC,Total Liabilities Net Minority Interest,1754767000000.0
+2024,Santander,SAN.MC,Total Liabilities Net Minority Interest,1729754000000.0
+2023,Santander,SAN.MC,Total Liabilities Net Minority Interest,1692821000000.0
+2022,Santander,SAN.MC,Total Liabilities Net Minority Interest,1637074000000.0
+2021,Santander,SAN.MC,Total Liabilities Net Minority Interest,
+2025,BBVA,BBVA.MC,Total Liabilities Net Minority Interest,797780000000.0
+2024,BBVA,BBVA.MC,Total Liabilities Net Minority Interest,712389000000.0
+2023,BBVA,BBVA.MC,Total Liabilities Net Minority Interest,720293000000.0
+2022,BBVA,BBVA.MC,Total Liabilities Net Minority Interest,661574000000.0
+2021,BBVA,BBVA.MC,Total Liabilities Net Minority Interest,
+2025,CaixaBank,CABK.MC,Total Liabilities Net Minority Interest,625514000000.0
+2024,CaixaBank,CABK.MC,Total Liabilities Net Minority Interest,594138000000.0
+2023,CaixaBank,CABK.MC,Total Liabilities Net Minority Interest,570828000000.0
+2022,CaixaBank,CABK.MC,Total Liabilities Net Minority Interest,565143000000.0
+2025,Santander,SAN.MC,Derivative Product Liabilities,56265000000.0
+2024,Santander,SAN.MC,Derivative Product Liabilities,62496000000.0
+2023,Santander,SAN.MC,Derivative Product Liabilities,58300000000.0
+2022,Santander,SAN.MC,Derivative Product Liabilities,74002000000.0
+2021,Santander,SAN.MC,Derivative Product Liabilities,
+2025,BBVA,BBVA.MC,Derivative Product Liabilities,32278000000.0
+2024,BBVA,BBVA.MC,Derivative Product Liabilities,35562000000.0
+2023,BBVA,BBVA.MC,Derivative Product Liabilities,35670000000.0
+2022,BBVA,BBVA.MC,Derivative Product Liabilities,41212000000.0
+2021,BBVA,BBVA.MC,Derivative Product Liabilities,
+2025,CaixaBank,CABK.MC,Derivative Product Liabilities,5590000000.0
+2024,CaixaBank,CABK.MC,Derivative Product Liabilities,6819000000.0
+2023,CaixaBank,CABK.MC,Derivative Product Liabilities,6959000000.0
+2022,CaixaBank,CABK.MC,Derivative Product Liabilities,6004000000.0
+2025,Santander,SAN.MC,Employee Benefits,2649000000.0
+2024,Santander,SAN.MC,Employee Benefits,2646000000.0
+2023,Santander,SAN.MC,Employee Benefits,3105000000.0
+2022,Santander,SAN.MC,Employee Benefits,3342000000.0
+2021,Santander,SAN.MC,Employee Benefits,
+2025,BBVA,BBVA.MC,Employee Benefits,
+2024,BBVA,BBVA.MC,Employee Benefits,
+2023,BBVA,BBVA.MC,Employee Benefits,
+2022,BBVA,BBVA.MC,Employee Benefits,
+2021,BBVA,BBVA.MC,Employee Benefits,
+2025,CaixaBank,CABK.MC,Employee Benefits,
+2024,CaixaBank,CABK.MC,Employee Benefits,
+2023,CaixaBank,CABK.MC,Employee Benefits,
+2022,CaixaBank,CABK.MC,Employee Benefits,
+2025,Santander,SAN.MC,Non Current Pension And Other Postretirement Benefit Plans,1656000000.0
+2024,Santander,SAN.MC,Non Current Pension And Other Postretirement Benefit Plans,1731000000.0
+2023,Santander,SAN.MC,Non Current Pension And Other Postretirement Benefit Plans,2225000000.0
+2022,Santander,SAN.MC,Non Current Pension And Other Postretirement Benefit Plans,2392000000.0
+2021,Santander,SAN.MC,Non Current Pension And Other Postretirement Benefit Plans,
+2025,BBVA,BBVA.MC,Non Current Pension And Other Postretirement Benefit Plans,2267000000.0
+2024,BBVA,BBVA.MC,Non Current Pension And Other Postretirement Benefit Plans,2348000000.0
+2023,BBVA,BBVA.MC,Non Current Pension And Other Postretirement Benefit Plans,2571000000.0
+2022,BBVA,BBVA.MC,Non Current Pension And Other Postretirement Benefit Plans,2632000000.0
+2021,BBVA,BBVA.MC,Non Current Pension And Other Postretirement Benefit Plans,
+2025,CaixaBank,CABK.MC,Non Current Pension And Other Postretirement Benefit Plans,
+2024,CaixaBank,CABK.MC,Non Current Pension And Other Postretirement Benefit Plans,
+2023,CaixaBank,CABK.MC,Non Current Pension And Other Postretirement Benefit Plans,
+2022,CaixaBank,CABK.MC,Non Current Pension And Other Postretirement Benefit Plans,
+2025,Santander,SAN.MC,Non Current Deferred Liabilities,5904000000.0
+2024,Santander,SAN.MC,Non Current Deferred Liabilities,6276000000.0
+2023,Santander,SAN.MC,Non Current Deferred Liabilities,6086000000.0
+2022,Santander,SAN.MC,Non Current Deferred Liabilities,6428000000.0
+2021,Santander,SAN.MC,Non Current Deferred Liabilities,
+2025,BBVA,BBVA.MC,Non Current Deferred Liabilities,2540000000.0
+2024,BBVA,BBVA.MC,Non Current Deferred Liabilities,2458000000.0
+2023,BBVA,BBVA.MC,Non Current Deferred Liabilities,1677000000.0
+2022,BBVA,BBVA.MC,Non Current Deferred Liabilities,1520000000.0
+2021,BBVA,BBVA.MC,Non Current Deferred Liabilities,
+2025,CaixaBank,CABK.MC,Non Current Deferred Liabilities,
+2024,CaixaBank,CABK.MC,Non Current Deferred Liabilities,
+2023,CaixaBank,CABK.MC,Non Current Deferred Liabilities,
+2022,CaixaBank,CABK.MC,Non Current Deferred Liabilities,
+2025,Santander,SAN.MC,Non Current Deferred Taxes Liabilities,5904000000.0
+2024,Santander,SAN.MC,Non Current Deferred Taxes Liabilities,6276000000.0
+2023,Santander,SAN.MC,Non Current Deferred Taxes Liabilities,6086000000.0
+2022,Santander,SAN.MC,Non Current Deferred Taxes Liabilities,6428000000.0
+2021,Santander,SAN.MC,Non Current Deferred Taxes Liabilities,
+2025,BBVA,BBVA.MC,Non Current Deferred Taxes Liabilities,2540000000.0
+2024,BBVA,BBVA.MC,Non Current Deferred Taxes Liabilities,2458000000.0
+2023,BBVA,BBVA.MC,Non Current Deferred Taxes Liabilities,1677000000.0
+2022,BBVA,BBVA.MC,Non Current Deferred Taxes Liabilities,1520000000.0
+2021,BBVA,BBVA.MC,Non Current Deferred Taxes Liabilities,
+2025,CaixaBank,CABK.MC,Non Current Deferred Taxes Liabilities,
+2024,CaixaBank,CABK.MC,Non Current Deferred Taxes Liabilities,
+2023,CaixaBank,CABK.MC,Non Current Deferred Taxes Liabilities,
+2022,CaixaBank,CABK.MC,Non Current Deferred Taxes Liabilities,
+2025,Santander,SAN.MC,Long Term Debt And Capital Lease Obligation,284939000000.0
+2024,Santander,SAN.MC,Long Term Debt And Capital Lease Obligation,327197000000.0
+2023,Santander,SAN.MC,Long Term Debt And Capital Lease Obligation,310393000000.0
+2022,Santander,SAN.MC,Long Term Debt And Capital Lease Obligation,282254000000.0
+2021,Santander,SAN.MC,Long Term Debt And Capital Lease Obligation,
+2025,BBVA,BBVA.MC,Long Term Debt And Capital Lease Obligation,89075000000.0
+2024,BBVA,BBVA.MC,Long Term Debt And Capital Lease Obligation,75930000000.0
+2023,BBVA,BBVA.MC,Long Term Debt And Capital Lease Obligation,74192000000.0
+2022,BBVA,BBVA.MC,Long Term Debt And Capital Lease Obligation,60116000000.0
+2021,BBVA,BBVA.MC,Long Term Debt And Capital Lease Obligation,
+2025,CaixaBank,CABK.MC,Long Term Debt And Capital Lease Obligation,49488000000.0
+2024,CaixaBank,CABK.MC,Long Term Debt And Capital Lease Obligation,54419000000.0
+2023,CaixaBank,CABK.MC,Long Term Debt And Capital Lease Obligation,54576000000.0
+2022,CaixaBank,CABK.MC,Long Term Debt And Capital Lease Obligation,50090000000.0
+2025,Santander,SAN.MC,Long Term Capital Lease Obligation,1356000000.0
+2024,Santander,SAN.MC,Long Term Capital Lease Obligation,1676000000.0
+2023,Santander,SAN.MC,Long Term Capital Lease Obligation,1814000000.0
+2022,Santander,SAN.MC,Long Term Capital Lease Obligation,1915000000.0
+2021,Santander,SAN.MC,Long Term Capital Lease Obligation,
+2025,BBVA,BBVA.MC,Long Term Capital Lease Obligation,1236000000.0
+2024,BBVA,BBVA.MC,Long Term Capital Lease Obligation,1467000000.0
+2023,BBVA,BBVA.MC,Long Term Capital Lease Obligation,1507000000.0
+2022,BBVA,BBVA.MC,Long Term Capital Lease Obligation,1398000000.0
+2021,BBVA,BBVA.MC,Long Term Capital Lease Obligation,
+2025,CaixaBank,CABK.MC,Long Term Capital Lease Obligation,
+2024,CaixaBank,CABK.MC,Long Term Capital Lease Obligation,
+2023,CaixaBank,CABK.MC,Long Term Capital Lease Obligation,
+2022,CaixaBank,CABK.MC,Long Term Capital Lease Obligation,
+2025,Santander,SAN.MC,Long Term Debt,283583000000.0
+2024,Santander,SAN.MC,Long Term Debt,325521000000.0
+2023,Santander,SAN.MC,Long Term Debt,308579000000.0
+2022,Santander,SAN.MC,Long Term Debt,280339000000.0
+2021,Santander,SAN.MC,Long Term Debt,
+2025,BBVA,BBVA.MC,Long Term Debt,87839000000.0
+2024,BBVA,BBVA.MC,Long Term Debt,74463000000.0
+2023,BBVA,BBVA.MC,Long Term Debt,72685000000.0
+2022,BBVA,BBVA.MC,Long Term Debt,58718000000.0
+2021,BBVA,BBVA.MC,Long Term Debt,
+2025,CaixaBank,CABK.MC,Long Term Debt,
+2024,CaixaBank,CABK.MC,Long Term Debt,
+2023,CaixaBank,CABK.MC,Long Term Debt,
+2022,CaixaBank,CABK.MC,Long Term Debt,
+2025,Santander,SAN.MC,Long Term Provisions,2717000000.0
+2024,Santander,SAN.MC,Long Term Provisions,3044000000.0
+2023,Santander,SAN.MC,Long Term Provisions,2621000000.0
+2022,Santander,SAN.MC,Long Term Provisions,2733000000.0
+2021,Santander,SAN.MC,Long Term Provisions,
+2025,BBVA,BBVA.MC,Long Term Provisions,1018000000.0
+2024,BBVA,BBVA.MC,Long Term Provisions,1096000000.0
+2023,BBVA,BBVA.MC,Long Term Provisions,1222000000.0
+2022,BBVA,BBVA.MC,Long Term Provisions,1150000000.0
+2021,BBVA,BBVA.MC,Long Term Provisions,
+2025,CaixaBank,CABK.MC,Long Term Provisions,
+2024,CaixaBank,CABK.MC,Long Term Provisions,
+2023,CaixaBank,CABK.MC,Long Term Provisions,
+2022,CaixaBank,CABK.MC,Long Term Provisions,
+2025,Santander,SAN.MC,Current Debt And Capital Lease Obligation,41273000000.0
+2024,Santander,SAN.MC,Current Debt And Capital Lease Obligation,526000000.0
+2023,Santander,SAN.MC,Current Debt And Capital Lease Obligation,586000000.0
+2022,Santander,SAN.MC,Current Debt And Capital Lease Obligation,707000000.0
+2021,Santander,SAN.MC,Current Debt And Capital Lease Obligation,
+2025,BBVA,BBVA.MC,Current Debt And Capital Lease Obligation,227000000.0
+2024,BBVA,BBVA.MC,Current Debt And Capital Lease Obligation,175000000.0
+2023,BBVA,BBVA.MC,Current Debt And Capital Lease Obligation,236000000.0
+2022,BBVA,BBVA.MC,Current Debt And Capital Lease Obligation,142000000.0
+2021,BBVA,BBVA.MC,Current Debt And Capital Lease Obligation,
+2025,CaixaBank,CABK.MC,Current Debt And Capital Lease Obligation,
+2024,CaixaBank,CABK.MC,Current Debt And Capital Lease Obligation,
+2023,CaixaBank,CABK.MC,Current Debt And Capital Lease Obligation,
+2022,CaixaBank,CABK.MC,Current Debt And Capital Lease Obligation,
+2025,Santander,SAN.MC,Current Capital Lease Obligation,466000000.0
+2024,Santander,SAN.MC,Current Capital Lease Obligation,526000000.0
+2023,Santander,SAN.MC,Current Capital Lease Obligation,586000000.0
+2022,Santander,SAN.MC,Current Capital Lease Obligation,707000000.0
+2021,Santander,SAN.MC,Current Capital Lease Obligation,
+2025,BBVA,BBVA.MC,Current Capital Lease Obligation,227000000.0
+2024,BBVA,BBVA.MC,Current Capital Lease Obligation,175000000.0
+2023,BBVA,BBVA.MC,Current Capital Lease Obligation,236000000.0
+2022,BBVA,BBVA.MC,Current Capital Lease Obligation,142000000.0
+2021,BBVA,BBVA.MC,Current Capital Lease Obligation,
+2025,CaixaBank,CABK.MC,Current Capital Lease Obligation,
+2024,CaixaBank,CABK.MC,Current Capital Lease Obligation,
+2023,CaixaBank,CABK.MC,Current Capital Lease Obligation,
+2022,CaixaBank,CABK.MC,Current Capital Lease Obligation,
+2025,Santander,SAN.MC,Current Debt,40807000000.0
+2024,Santander,SAN.MC,Current Debt,37295000000.0
+2023,Santander,SAN.MC,Current Debt,46170000000.0
+2022,Santander,SAN.MC,Current Debt,43025000000.0
+2021,Santander,SAN.MC,Current Debt,
+2025,BBVA,BBVA.MC,Current Debt,
+2024,BBVA,BBVA.MC,Current Debt,
+2023,BBVA,BBVA.MC,Current Debt,
+2022,BBVA,BBVA.MC,Current Debt,
+2021,BBVA,BBVA.MC,Current Debt,
+2025,CaixaBank,CABK.MC,Current Debt,
+2024,CaixaBank,CABK.MC,Current Debt,
+2023,CaixaBank,CABK.MC,Current Debt,
+2022,CaixaBank,CABK.MC,Current Debt,
+2025,Santander,SAN.MC,Current Notes Payable,40807000000.0
+2024,Santander,SAN.MC,Current Notes Payable,37295000000.0
+2023,Santander,SAN.MC,Current Notes Payable,46170000000.0
+2022,Santander,SAN.MC,Current Notes Payable,43025000000.0
+2021,Santander,SAN.MC,Current Notes Payable,
+2025,BBVA,BBVA.MC,Current Notes Payable,
+2024,BBVA,BBVA.MC,Current Notes Payable,
+2023,BBVA,BBVA.MC,Current Notes Payable,
+2022,BBVA,BBVA.MC,Current Notes Payable,
+2021,BBVA,BBVA.MC,Current Notes Payable,
+2025,CaixaBank,CABK.MC,Current Notes Payable,
+2024,CaixaBank,CABK.MC,Current Notes Payable,
+2023,CaixaBank,CABK.MC,Current Notes Payable,
+2022,CaixaBank,CABK.MC,Current Notes Payable,
+2025,Santander,SAN.MC,Payables And Accrued Expenses,21473000000.0
+2024,Santander,SAN.MC,Payables And Accrued Expenses,20935000000.0
+2023,Santander,SAN.MC,Payables And Accrued Expenses,21292000000.0
+2022,Santander,SAN.MC,Payables And Accrued Expenses,20306000000.0
+2021,Santander,SAN.MC,Payables And Accrued Expenses,
+2025,BBVA,BBVA.MC,Payables And Accrued Expenses,23738000000.0
+2024,BBVA,BBVA.MC,Payables And Accrued Expenses,19927000000.0
+2023,BBVA,BBVA.MC,Payables And Accrued Expenses,17295000000.0
+2022,BBVA,BBVA.MC,Payables And Accrued Expenses,16693000000.0
+2021,BBVA,BBVA.MC,Payables And Accrued Expenses,
+2025,CaixaBank,CABK.MC,Payables And Accrued Expenses,
+2024,CaixaBank,CABK.MC,Payables And Accrued Expenses,
+2023,CaixaBank,CABK.MC,Payables And Accrued Expenses,
+2022,CaixaBank,CABK.MC,Payables And Accrued Expenses,
+2025,Santander,SAN.MC,Current Accrued Expenses,9018000000.0
+2024,Santander,SAN.MC,Current Accrued Expenses,9003000000.0
+2023,Santander,SAN.MC,Current Accrued Expenses,9136000000.0
+2022,Santander,SAN.MC,Current Accrued Expenses,8445000000.0
+2021,Santander,SAN.MC,Current Accrued Expenses,
+2025,BBVA,BBVA.MC,Current Accrued Expenses,3463000000.0
+2024,BBVA,BBVA.MC,Current Accrued Expenses,3066000000.0
+2023,BBVA,BBVA.MC,Current Accrued Expenses,2878000000.0
+2022,BBVA,BBVA.MC,Current Accrued Expenses,2595000000.0
+2021,BBVA,BBVA.MC,Current Accrued Expenses,
+2025,CaixaBank,CABK.MC,Current Accrued Expenses,
+2024,CaixaBank,CABK.MC,Current Accrued Expenses,
+2023,CaixaBank,CABK.MC,Current Accrued Expenses,
+2022,CaixaBank,CABK.MC,Current Accrued Expenses,
+2025,Santander,SAN.MC,Payables,12455000000.0
+2024,Santander,SAN.MC,Payables,11932000000.0
+2023,Santander,SAN.MC,Payables,12156000000.0
+2022,Santander,SAN.MC,Payables,11861000000.0
+2021,Santander,SAN.MC,Payables,
+2025,BBVA,BBVA.MC,Payables,20275000000.0
+2024,BBVA,BBVA.MC,Payables,16861000000.0
+2023,BBVA,BBVA.MC,Payables,14417000000.0
+2022,BBVA,BBVA.MC,Payables,14098000000.0
+2021,BBVA,BBVA.MC,Payables,
+2025,CaixaBank,CABK.MC,Payables,3577000000.0
+2024,CaixaBank,CABK.MC,Payables,3614000000.0
+2023,CaixaBank,CABK.MC,Payables,2925000000.0
+2022,CaixaBank,CABK.MC,Payables,2886000000.0
+2025,Santander,SAN.MC,Total Tax Payable,9935000000.0
+2024,Santander,SAN.MC,Total Tax Payable,9478000000.0
+2023,Santander,SAN.MC,Total Tax Payable,8832000000.0
+2022,Santander,SAN.MC,Total Tax Payable,8836000000.0
+2021,Santander,SAN.MC,Total Tax Payable,
+2025,BBVA,BBVA.MC,Total Tax Payable,1480000000.0
+2024,BBVA,BBVA.MC,Total Tax Payable,575000000.0
+2023,BBVA,BBVA.MC,Total Tax Payable,878000000.0
+2022,BBVA,BBVA.MC,Total Tax Payable,1415000000.0
+2021,BBVA,BBVA.MC,Total Tax Payable,
+2025,CaixaBank,CABK.MC,Total Tax Payable,2018000000.0
+2024,CaixaBank,CABK.MC,Total Tax Payable,1458000000.0
+2023,CaixaBank,CABK.MC,Total Tax Payable,748000000.0
+2022,CaixaBank,CABK.MC,Total Tax Payable,452000000.0
+2025,Santander,SAN.MC,Income Tax Payable,9935000000.0
+2024,Santander,SAN.MC,Income Tax Payable,9478000000.0
+2023,Santander,SAN.MC,Income Tax Payable,8832000000.0
+2022,Santander,SAN.MC,Income Tax Payable,8836000000.0
+2021,Santander,SAN.MC,Income Tax Payable,
+2025,BBVA,BBVA.MC,Income Tax Payable,1480000000.0
+2024,BBVA,BBVA.MC,Income Tax Payable,575000000.0
+2023,BBVA,BBVA.MC,Income Tax Payable,878000000.0
+2022,BBVA,BBVA.MC,Income Tax Payable,1415000000.0
+2021,BBVA,BBVA.MC,Income Tax Payable,
+2025,CaixaBank,CABK.MC,Income Tax Payable,
+2024,CaixaBank,CABK.MC,Income Tax Payable,
+2023,CaixaBank,CABK.MC,Income Tax Payable,
+2022,CaixaBank,CABK.MC,Income Tax Payable,
+2025,Santander,SAN.MC,Accounts Payable,2520000000.0
+2024,Santander,SAN.MC,Accounts Payable,2454000000.0
+2023,Santander,SAN.MC,Accounts Payable,3324000000.0
+2022,Santander,SAN.MC,Accounts Payable,3025000000.0
+2021,Santander,SAN.MC,Accounts Payable,
+2025,BBVA,BBVA.MC,Accounts Payable,
+2024,BBVA,BBVA.MC,Accounts Payable,
+2023,BBVA,BBVA.MC,Accounts Payable,
+2022,BBVA,BBVA.MC,Accounts Payable,
+2021,BBVA,BBVA.MC,Accounts Payable,
+2025,CaixaBank,CABK.MC,Accounts Payable,811000000.0
+2024,CaixaBank,CABK.MC,Accounts Payable,1372000000.0
+2023,CaixaBank,CABK.MC,Accounts Payable,1004000000.0
+2022,CaixaBank,CABK.MC,Accounts Payable,1178000000.0
+2025,Santander,SAN.MC,Total Assets,1867515000000.0
+2024,Santander,SAN.MC,Total Assets,1837081000000.0
+2023,Santander,SAN.MC,Total Assets,1797062000000.0
+2022,Santander,SAN.MC,Total Assets,1734659000000.0
+2021,Santander,SAN.MC,Total Assets,
+2025,BBVA,BBVA.MC,Total Assets,859576000000.0
+2024,BBVA,BBVA.MC,Total Assets,772402000000.0
+2023,BBVA,BBVA.MC,Total Assets,775558000000.0
+2022,BBVA,BBVA.MC,Total Assets,712092000000.0
+2021,BBVA,BBVA.MC,Total Assets,
+2025,CaixaBank,CABK.MC,Total Assets,664040000000.0
+2024,CaixaBank,CABK.MC,Total Assets,631003000000.0
+2023,CaixaBank,CABK.MC,Total Assets,607167000000.0
+2022,CaixaBank,CABK.MC,Total Assets,598850000000.0
+2025,Santander,SAN.MC,Defined Pension Benefit,851000000.0
+2024,Santander,SAN.MC,Defined Pension Benefit,758000000.0
+2023,Santander,SAN.MC,Defined Pension Benefit,1094000000.0
+2022,Santander,SAN.MC,Defined Pension Benefit,1449000000.0
+2021,Santander,SAN.MC,Defined Pension Benefit,
+2025,BBVA,BBVA.MC,Defined Pension Benefit,
+2024,BBVA,BBVA.MC,Defined Pension Benefit,
+2023,BBVA,BBVA.MC,Defined Pension Benefit,
+2022,BBVA,BBVA.MC,Defined Pension Benefit,
+2021,BBVA,BBVA.MC,Defined Pension Benefit,
+2025,CaixaBank,CABK.MC,Defined Pension Benefit,34000000.0
+2024,CaixaBank,CABK.MC,Defined Pension Benefit,64000000.0
+2023,CaixaBank,CABK.MC,Defined Pension Benefit,137000000.0
+2022,CaixaBank,CABK.MC,Defined Pension Benefit,408000000.0
+2025,Santander,SAN.MC,Investments And Advances,337204000000.0
+2024,Santander,SAN.MC,Investments And Advances,314244000000.0
+2023,Santander,SAN.MC,Investments And Advances,271735000000.0
+2022,Santander,SAN.MC,Investments And Advances,217049000000.0
+2021,Santander,SAN.MC,Investments And Advances,
+2025,BBVA,BBVA.MC,Investments And Advances,185218000000.0
+2024,BBVA,BBVA.MC,Investments And Advances,164720000000.0
+2023,BBVA,BBVA.MC,Investments And Advances,155178000000.0
+2022,BBVA,BBVA.MC,Investments And Advances,139227000000.0
+2021,BBVA,BBVA.MC,Investments And Advances,
+2025,CaixaBank,CABK.MC,Investments And Advances,195880000000.0
+2024,CaixaBank,CABK.MC,Investments And Advances,180568000000.0
+2023,CaixaBank,CABK.MC,Investments And Advances,178012000000.0
+2022,CaixaBank,CABK.MC,Investments And Advances,174900000000.0
+2025,Santander,SAN.MC,Available For Sale Securities,191246000000.0
+2024,Santander,SAN.MC,Available For Sale Securities,188164000000.0
+2023,Santander,SAN.MC,Available For Sale Securities,165397000000.0
+2022,Santander,SAN.MC,Available For Sale Securities,134426000000.0
+2021,Santander,SAN.MC,Available For Sale Securities,
+2025,BBVA,BBVA.MC,Available For Sale Securities,85116000000.0
+2024,BBVA,BBVA.MC,Available For Sale Securities,70039000000.0
+2023,BBVA,BBVA.MC,Available For Sale Securities,58864000000.0
+2022,BBVA,BBVA.MC,Available For Sale Securities,44192000000.0
+2021,BBVA,BBVA.MC,Available For Sale Securities,
+2025,CaixaBank,CABK.MC,Available For Sale Securities,160106000000.0
+2024,CaixaBank,CABK.MC,Available For Sale Securities,148808000000.0
+2023,CaixaBank,CABK.MC,Available For Sale Securities,147506000000.0
+2022,CaixaBank,CABK.MC,Available For Sale Securities,145469000000.0
+2025,Santander,SAN.MC,Trading Securities,120598000000.0
+2024,Santander,SAN.MC,Trading Securities,99282000000.0
+2023,Santander,SAN.MC,Trading Securities,77181000000.0
+2022,Santander,SAN.MC,Trading Securities,51469000000.0
+2021,Santander,SAN.MC,Trading Securities,
+2025,BBVA,BBVA.MC,Trading Securities,40747000000.0
+2024,BBVA,BBVA.MC,Trading Securities,34715000000.0
+2023,BBVA,BBVA.MC,Trading Securities,33158000000.0
+2022,BBVA,BBVA.MC,Trading Securities,28771000000.0
+2021,BBVA,BBVA.MC,Trading Securities,
+2025,CaixaBank,CABK.MC,Trading Securities,1421000000.0
+2024,CaixaBank,CABK.MC,Trading Securities,821000000.0
+2023,CaixaBank,CABK.MC,Trading Securities,649000000.0
+2022,CaixaBank,CABK.MC,Trading Securities,419000000.0
+2025,Santander,SAN.MC,Long Term Equity Investment,7052000000.0
+2024,Santander,SAN.MC,Long Term Equity Investment,7277000000.0
+2023,Santander,SAN.MC,Long Term Equity Investment,7646000000.0
+2022,Santander,SAN.MC,Long Term Equity Investment,7615000000.0
+2021,Santander,SAN.MC,Long Term Equity Investment,
+2025,BBVA,BBVA.MC,Long Term Equity Investment,994000000.0
+2024,BBVA,BBVA.MC,Long Term Equity Investment,989000000.0
+2023,BBVA,BBVA.MC,Long Term Equity Investment,976000000.0
+2022,BBVA,BBVA.MC,Long Term Equity Investment,916000000.0
+2021,BBVA,BBVA.MC,Long Term Equity Investment,
+2025,CaixaBank,CABK.MC,Long Term Equity Investment,1749000000.0
+2024,CaixaBank,CABK.MC,Long Term Equity Investment,1874000000.0
+2023,CaixaBank,CABK.MC,Long Term Equity Investment,1918000000.0
+2022,CaixaBank,CABK.MC,Long Term Equity Investment,2054000000.0
+2025,Santander,SAN.MC,Goodwill And Other Intangible Assets,17308000000.0
+2024,Santander,SAN.MC,Goodwill And Other Intangible Assets,19259000000.0
+2023,Santander,SAN.MC,Goodwill And Other Intangible Assets,19871000000.0
+2022,Santander,SAN.MC,Goodwill And Other Intangible Assets,18645000000.0
+2021,Santander,SAN.MC,Goodwill And Other Intangible Assets,
+2025,BBVA,BBVA.MC,Goodwill And Other Intangible Assets,2855000000.0
+2024,BBVA,BBVA.MC,Goodwill And Other Intangible Assets,2490000000.0
+2023,BBVA,BBVA.MC,Goodwill And Other Intangible Assets,2363000000.0
+2022,BBVA,BBVA.MC,Goodwill And Other Intangible Assets,2156000000.0
+2021,BBVA,BBVA.MC,Goodwill And Other Intangible Assets,
+2025,CaixaBank,CABK.MC,Goodwill And Other Intangible Assets,5269000000.0
+2024,CaixaBank,CABK.MC,Goodwill And Other Intangible Assets,5073000000.0
+2023,CaixaBank,CABK.MC,Goodwill And Other Intangible Assets,4987000000.0
+2022,CaixaBank,CABK.MC,Goodwill And Other Intangible Assets,5024000000.0
+2025,Santander,SAN.MC,Other Intangible Assets,5350000000.0
+2024,Santander,SAN.MC,Other Intangible Assets,5821000000.0
+2023,Santander,SAN.MC,Other Intangible Assets,5854000000.0
+2022,Santander,SAN.MC,Other Intangible Assets,4904000000.0
+2021,Santander,SAN.MC,Other Intangible Assets,
+2025,BBVA,BBVA.MC,Other Intangible Assets,2140000000.0
+2024,BBVA,BBVA.MC,Other Intangible Assets,1790000000.0
+2023,BBVA,BBVA.MC,Other Intangible Assets,1568000000.0
+2022,BBVA,BBVA.MC,Other Intangible Assets,1449000000.0
+2021,BBVA,BBVA.MC,Other Intangible Assets,
+2025,CaixaBank,CABK.MC,Other Intangible Assets,2175000000.0
+2024,CaixaBank,CABK.MC,Other Intangible Assets,1979000000.0
+2023,CaixaBank,CABK.MC,Other Intangible Assets,1893000000.0
+2022,CaixaBank,CABK.MC,Other Intangible Assets,1857000000.0
+2025,Santander,SAN.MC,Goodwill,11958000000.0
+2024,Santander,SAN.MC,Goodwill,13438000000.0
+2023,Santander,SAN.MC,Goodwill,14017000000.0
+2022,Santander,SAN.MC,Goodwill,13741000000.0
+2021,Santander,SAN.MC,Goodwill,
+2025,BBVA,BBVA.MC,Goodwill,715000000.0
+2024,BBVA,BBVA.MC,Goodwill,700000000.0
+2023,BBVA,BBVA.MC,Goodwill,795000000.0
+2022,BBVA,BBVA.MC,Goodwill,707000000.0
+2021,BBVA,BBVA.MC,Goodwill,
+2025,CaixaBank,CABK.MC,Goodwill,3094000000.0
+2024,CaixaBank,CABK.MC,Goodwill,3094000000.0
+2023,CaixaBank,CABK.MC,Goodwill,3094000000.0
+2022,CaixaBank,CABK.MC,Goodwill,3167000000.0
+2025,Santander,SAN.MC,Net PPE,26416000000.0
+2024,Santander,SAN.MC,Net PPE,31212000000.0
+2023,Santander,SAN.MC,Net PPE,32926000000.0
+2022,Santander,SAN.MC,Net PPE,33044000000.0
+2021,Santander,SAN.MC,Net PPE,
+2025,BBVA,BBVA.MC,Net PPE,9246000000.0
+2024,BBVA,BBVA.MC,Net PPE,9506000000.0
+2023,BBVA,BBVA.MC,Net PPE,9047000000.0
+2022,BBVA,BBVA.MC,Net PPE,8442000000.0
+2021,BBVA,BBVA.MC,Net PPE,
+2025,CaixaBank,CABK.MC,Net PPE,5630000000.0
+2024,CaixaBank,CABK.MC,Net PPE,5712000000.0
+2023,CaixaBank,CABK.MC,Net PPE,5877000000.0
+2022,CaixaBank,CABK.MC,Net PPE,5919000000.0
+2025,Santander,SAN.MC,Accumulated Depreciation,-16778000000.0
+2024,Santander,SAN.MC,Accumulated Depreciation,-17843000000.0
+2023,Santander,SAN.MC,Accumulated Depreciation,-18621000000.0
+2022,Santander,SAN.MC,Accumulated Depreciation,-18692000000.0
+2021,Santander,SAN.MC,Accumulated Depreciation,
+2025,BBVA,BBVA.MC,Accumulated Depreciation,-8011000000.0
+2024,BBVA,BBVA.MC,Accumulated Depreciation,-7569000000.0
+2023,BBVA,BBVA.MC,Accumulated Depreciation,-6993000000.0
+2022,BBVA,BBVA.MC,Accumulated Depreciation,-6192000000.0
+2021,BBVA,BBVA.MC,Accumulated Depreciation,
+2025,CaixaBank,CABK.MC,Accumulated Depreciation,-6168000000.0
+2024,CaixaBank,CABK.MC,Accumulated Depreciation,-6020000000.0
+2023,CaixaBank,CABK.MC,Accumulated Depreciation,-5733000000.0
+2022,CaixaBank,CABK.MC,Accumulated Depreciation,-5534000000.0
+2025,Santander,SAN.MC,Gross PPE,43194000000.0
+2024,Santander,SAN.MC,Gross PPE,49055000000.0
+2023,Santander,SAN.MC,Gross PPE,51547000000.0
+2022,Santander,SAN.MC,Gross PPE,51736000000.0
+2021,Santander,SAN.MC,Gross PPE,
+2025,BBVA,BBVA.MC,Gross PPE,17257000000.0
+2024,BBVA,BBVA.MC,Gross PPE,17075000000.0
+2023,BBVA,BBVA.MC,Gross PPE,16040000000.0
+2022,BBVA,BBVA.MC,Gross PPE,14634000000.0
+2021,BBVA,BBVA.MC,Gross PPE,
+2025,CaixaBank,CABK.MC,Gross PPE,11798000000.0
+2024,CaixaBank,CABK.MC,Gross PPE,11732000000.0
+2023,CaixaBank,CABK.MC,Gross PPE,11610000000.0
+2022,CaixaBank,CABK.MC,Gross PPE,11453000000.0
+2025,Santander,SAN.MC,Construction In Progress,322000000.0
+2024,Santander,SAN.MC,Construction In Progress,297000000.0
+2023,Santander,SAN.MC,Construction In Progress,244000000.0
+2022,Santander,SAN.MC,Construction In Progress,217000000.0
+2021,Santander,SAN.MC,Construction In Progress,
+2025,BBVA,BBVA.MC,Construction In Progress,83000000.0
+2024,BBVA,BBVA.MC,Construction In Progress,155000000.0
+2023,BBVA,BBVA.MC,Construction In Progress,199000000.0
+2022,BBVA,BBVA.MC,Construction In Progress,93000000.0
+2021,BBVA,BBVA.MC,Construction In Progress,
+2025,CaixaBank,CABK.MC,Construction In Progress,
+2024,CaixaBank,CABK.MC,Construction In Progress,
+2023,CaixaBank,CABK.MC,Construction In Progress,
+2022,CaixaBank,CABK.MC,Construction In Progress,
+2025,Santander,SAN.MC,Other Properties,19053000000.0
+2024,Santander,SAN.MC,Other Properties,23399000000.0
+2023,Santander,SAN.MC,Other Properties,25304000000.0
+2022,Santander,SAN.MC,Other Properties,25166000000.0
+2021,Santander,SAN.MC,Other Properties,
+2025,BBVA,BBVA.MC,Other Properties,3768000000.0
+2024,BBVA,BBVA.MC,Other Properties,3597000000.0
+2023,BBVA,BBVA.MC,Other Properties,3012000000.0
+2022,BBVA,BBVA.MC,Other Properties,2453000000.0
+2021,BBVA,BBVA.MC,Other Properties,
+2025,CaixaBank,CABK.MC,Other Properties,
+2024,CaixaBank,CABK.MC,Other Properties,
+2023,CaixaBank,CABK.MC,Other Properties,
+2022,CaixaBank,CABK.MC,Other Properties,
+2025,Santander,SAN.MC,Machinery Furniture Equipment,9752000000.0
+2024,Santander,SAN.MC,Machinery Furniture Equipment,10246000000.0
+2023,Santander,SAN.MC,Machinery Furniture Equipment,11026000000.0
+2022,Santander,SAN.MC,Machinery Furniture Equipment,11730000000.0
+2021,Santander,SAN.MC,Machinery Furniture Equipment,
+2025,BBVA,BBVA.MC,Machinery Furniture Equipment,7029000000.0
+2024,BBVA,BBVA.MC,Machinery Furniture Equipment,6848000000.0
+2023,BBVA,BBVA.MC,Machinery Furniture Equipment,6424000000.0
+2022,BBVA,BBVA.MC,Machinery Furniture Equipment,5833000000.0
+2021,BBVA,BBVA.MC,Machinery Furniture Equipment,
+2025,CaixaBank,CABK.MC,Machinery Furniture Equipment,6167000000.0
+2024,CaixaBank,CABK.MC,Machinery Furniture Equipment,6230000000.0
+2023,CaixaBank,CABK.MC,Machinery Furniture Equipment,6081000000.0
+2022,CaixaBank,CABK.MC,Machinery Furniture Equipment,5980000000.0
+2025,Santander,SAN.MC,Properties,14067000000.0
+2024,Santander,SAN.MC,Properties,15113000000.0
+2023,Santander,SAN.MC,Properties,14973000000.0
+2022,Santander,SAN.MC,Properties,14623000000.0
+2021,Santander,SAN.MC,Properties,
+2025,BBVA,BBVA.MC,Properties,6377000000.0
+2024,BBVA,BBVA.MC,Properties,6475000000.0
+2023,BBVA,BBVA.MC,Properties,6405000000.0
+2022,BBVA,BBVA.MC,Properties,6255000000.0
+2021,BBVA,BBVA.MC,Properties,
+2025,CaixaBank,CABK.MC,Properties,
+2024,CaixaBank,CABK.MC,Properties,
+2023,CaixaBank,CABK.MC,Properties,
+2022,CaixaBank,CABK.MC,Properties,
+2025,Santander,SAN.MC,Prepaid Assets,3121000000.0
+2024,Santander,SAN.MC,Prepaid Assets,3016000000.0
+2023,Santander,SAN.MC,Prepaid Assets,2911000000.0
+2022,Santander,SAN.MC,Prepaid Assets,3003000000.0
+2021,Santander,SAN.MC,Prepaid Assets,
+2025,BBVA,BBVA.MC,Prepaid Assets,
+2024,BBVA,BBVA.MC,Prepaid Assets,
+2023,BBVA,BBVA.MC,Prepaid Assets,
+2022,BBVA,BBVA.MC,Prepaid Assets,
+2021,BBVA,BBVA.MC,Prepaid Assets,6243000000.0
+2025,CaixaBank,CABK.MC,Prepaid Assets,706000000.0
+2024,CaixaBank,CABK.MC,Prepaid Assets,792000000.0
+2023,CaixaBank,CABK.MC,Prepaid Assets,734000000.0
+2022,CaixaBank,CABK.MC,Prepaid Assets,853000000.0
+2025,Santander,SAN.MC,Receivables,11132000000.0
+2024,Santander,SAN.MC,Receivables,11426000000.0
+2023,Santander,SAN.MC,Receivables,10623000000.0
+2022,Santander,SAN.MC,Receivables,49033000000.0
+2021,Santander,SAN.MC,Receivables,
+2025,BBVA,BBVA.MC,Receivables,16709000000.0
+2024,BBVA,BBVA.MC,Receivables,16282000000.0
+2023,BBVA,BBVA.MC,Receivables,13691000000.0
+2022,BBVA,BBVA.MC,Receivables,12010000000.0
+2021,BBVA,BBVA.MC,Receivables,
+2025,CaixaBank,CABK.MC,Receivables,1000000.0
+2024,CaixaBank,CABK.MC,Receivables,26000000.0
+2023,CaixaBank,CABK.MC,Receivables,44000000.0
+2022,CaixaBank,CABK.MC,Receivables,173000000.0
+2025,Santander,SAN.MC,Other Receivables,11132000000.0
+2024,Santander,SAN.MC,Other Receivables,11426000000.0
+2023,Santander,SAN.MC,Other Receivables,10623000000.0
+2022,Santander,SAN.MC,Other Receivables,49033000000.0
+2021,Santander,SAN.MC,Other Receivables,
+2025,BBVA,BBVA.MC,Other Receivables,16709000000.0
+2024,BBVA,BBVA.MC,Other Receivables,16282000000.0
+2023,BBVA,BBVA.MC,Other Receivables,13691000000.0
+2022,BBVA,BBVA.MC,Other Receivables,12010000000.0
+2021,BBVA,BBVA.MC,Other Receivables,
+2025,CaixaBank,CABK.MC,Other Receivables,
+2024,CaixaBank,CABK.MC,Other Receivables,
+2023,CaixaBank,CABK.MC,Other Receivables,
+2022,CaixaBank,CABK.MC,Other Receivables,
+2025,Santander,SAN.MC,Other Short Term Investments,18308000000.0
+2024,Santander,SAN.MC,Other Short Term Investments,19521000000.0
+2023,Santander,SAN.MC,Other Short Term Investments,21511000000.0
+2022,Santander,SAN.MC,Other Short Term Investments,23539000000.0
+2021,Santander,SAN.MC,Other Short Term Investments,
+2025,BBVA,BBVA.MC,Other Short Term Investments,58361000000.0
+2024,BBVA,BBVA.MC,Other Short Term Investments,58977000000.0
+2023,BBVA,BBVA.MC,Other Short Term Investments,62180000000.0
+2022,BBVA,BBVA.MC,Other Short Term Investments,65348000000.0
+2021,BBVA,BBVA.MC,Other Short Term Investments,
+2025,CaixaBank,CABK.MC,Other Short Term Investments,
+2024,CaixaBank,CABK.MC,Other Short Term Investments,
+2023,CaixaBank,CABK.MC,Other Short Term Investments,
+2022,CaixaBank,CABK.MC,Other Short Term Investments,
+2025,Santander,SAN.MC,Cash And Cash Equivalents,179296000000.0
+2024,Santander,SAN.MC,Cash And Cash Equivalents,217892000000.0
+2023,Santander,SAN.MC,Cash And Cash Equivalents,246895000000.0
+2022,Santander,SAN.MC,Cash And Cash Equivalents,259017000000.0
+2021,Santander,SAN.MC,Cash And Cash Equivalents,
+2025,BBVA,BBVA.MC,Cash And Cash Equivalents,69887000000.0
+2024,BBVA,BBVA.MC,Cash And Cash Equivalents,59881000000.0
+2023,BBVA,BBVA.MC,Cash And Cash Equivalents,81263000000.0
+2022,BBVA,BBVA.MC,Cash And Cash Equivalents,84250000000.0
+2021,BBVA,BBVA.MC,Cash And Cash Equivalents,
+2025,CaixaBank,CABK.MC,Cash And Cash Equivalents,45828000000.0
+2024,CaixaBank,CABK.MC,Cash And Cash Equivalents,49804000000.0
+2023,CaixaBank,CABK.MC,Cash And Cash Equivalents,37861000000.0
+2022,CaixaBank,CABK.MC,Cash And Cash Equivalents,20522000000.0
+2025,Santander,SAN.MC,Cash Financial,152281000000.0
+2024,Santander,SAN.MC,Cash Financial,192208000000.0
+2023,Santander,SAN.MC,Cash Financial,220342000000.0
+2022,Santander,SAN.MC,Cash Financial,223073000000.0
+2021,Santander,SAN.MC,Cash Financial,
+2025,BBVA,BBVA.MC,Cash Financial,8050000000.0
+2024,BBVA,BBVA.MC,Cash Financial,8636000000.0
+2023,BBVA,BBVA.MC,Cash Financial,7751000000.0
+2022,BBVA,BBVA.MC,Cash Financial,6533000000.0
+2021,BBVA,BBVA.MC,Cash Financial,
+2025,CaixaBank,CABK.MC,Cash Financial,2512000000.0
+2024,CaixaBank,CABK.MC,Cash Financial,2402000000.0
+2023,CaixaBank,CABK.MC,Cash Financial,2418000000.0
+2022,CaixaBank,CABK.MC,Cash Financial,2560000000.0
+2025,Santander,SAN.MC,Cash Cash Equivalents And Federal Funds Sold,246293000000.0
+2024,Santander,SAN.MC,Cash Cash Equivalents And Federal Funds Sold,279790000000.0
+2023,Santander,SAN.MC,Cash Cash Equivalents And Federal Funds Sold,302793000000.0
+2022,Santander,SAN.MC,Cash Cash Equivalents And Federal Funds Sold,325838000000.0
+2021,Santander,SAN.MC,Cash Cash Equivalents And Federal Funds Sold,
+2025,BBVA,BBVA.MC,Cash Cash Equivalents And Federal Funds Sold,125963000000.0
+2024,BBVA,BBVA.MC,Cash Cash Equivalents And Federal Funds Sold,105882000000.0
+2023,BBVA,BBVA.MC,Cash Cash Equivalents And Federal Funds Sold,161479000000.0
+2022,BBVA,BBVA.MC,Cash Cash Equivalents And Federal Funds Sold,131268000000.0
+2021,BBVA,BBVA.MC,Cash Cash Equivalents And Federal Funds Sold,
+2025,CaixaBank,CABK.MC,Cash Cash Equivalents And Federal Funds Sold,45828000000.0
+2024,CaixaBank,CABK.MC,Cash Cash Equivalents And Federal Funds Sold,49804000000.0
+2023,CaixaBank,CABK.MC,Cash Cash Equivalents And Federal Funds Sold,37861000000.0
+2022,CaixaBank,CABK.MC,Cash Cash Equivalents And Federal Funds Sold,20522000000.0
+2025,Santander,SAN.MC,Other Payable,
+2024,Santander,SAN.MC,Other Payable,
+2023,Santander,SAN.MC,Other Payable,
+2022,Santander,SAN.MC,Other Payable,
+2021,Santander,SAN.MC,Other Payable,
+2025,BBVA,BBVA.MC,Other Payable,18795000000.0
+2024,BBVA,BBVA.MC,Other Payable,16286000000.0
+2023,BBVA,BBVA.MC,Other Payable,13539000000.0
+2022,BBVA,BBVA.MC,Other Payable,12683000000.0
+2021,BBVA,BBVA.MC,Other Payable,
+2025,CaixaBank,CABK.MC,Other Payable,748000000.0
+2024,CaixaBank,CABK.MC,Other Payable,784000000.0
+2023,CaixaBank,CABK.MC,Other Payable,1173000000.0
+2022,CaixaBank,CABK.MC,Other Payable,1256000000.0
+2025,Santander,SAN.MC,Accounts Receivable,
+2024,Santander,SAN.MC,Accounts Receivable,
+2023,Santander,SAN.MC,Accounts Receivable,
+2022,Santander,SAN.MC,Accounts Receivable,
+2021,Santander,SAN.MC,Accounts Receivable,
+2025,BBVA,BBVA.MC,Accounts Receivable,
+2024,BBVA,BBVA.MC,Accounts Receivable,31693000000.0
+2023,BBVA,BBVA.MC,Accounts Receivable,25096000000.0
+2022,BBVA,BBVA.MC,Accounts Receivable,25987000000.0
+2021,BBVA,BBVA.MC,Accounts Receivable,19524000000.0
+2025,CaixaBank,CABK.MC,Accounts Receivable,
+2024,CaixaBank,CABK.MC,Accounts Receivable,
+2023,CaixaBank,CABK.MC,Accounts Receivable,
+2022,CaixaBank,CABK.MC,Accounts Receivable,
+2025,Santander,SAN.MC,Preferred Securities Outside Stock Equity,
+2024,Santander,SAN.MC,Preferred Securities Outside Stock Equity,
+2023,Santander,SAN.MC,Preferred Securities Outside Stock Equity,
+2022,Santander,SAN.MC,Preferred Securities Outside Stock Equity,
+2021,Santander,SAN.MC,Preferred Securities Outside Stock Equity,
+2025,BBVA,BBVA.MC,Preferred Securities Outside Stock Equity,
+2024,BBVA,BBVA.MC,Preferred Securities Outside Stock Equity,
+2023,BBVA,BBVA.MC,Preferred Securities Outside Stock Equity,
+2022,BBVA,BBVA.MC,Preferred Securities Outside Stock Equity,
+2021,BBVA,BBVA.MC,Preferred Securities Outside Stock Equity,
+2025,CaixaBank,CABK.MC,Preferred Securities Outside Stock Equity,4745000000.0
+2024,CaixaBank,CABK.MC,Preferred Securities Outside Stock Equity,4250000000.0
+2023,CaixaBank,CABK.MC,Preferred Securities Outside Stock Equity,4500000000.0
+2022,CaixaBank,CABK.MC,Preferred Securities Outside Stock Equity,4250000000.0
+2025,Santander,SAN.MC,Investmentin Financial Assets,
+2024,Santander,SAN.MC,Investmentin Financial Assets,
+2023,Santander,SAN.MC,Investmentin Financial Assets,
+2022,Santander,SAN.MC,Investmentin Financial Assets,
+2021,Santander,SAN.MC,Investmentin Financial Assets,
+2025,BBVA,BBVA.MC,Investmentin Financial Assets,
+2024,BBVA,BBVA.MC,Investmentin Financial Assets,
+2023,BBVA,BBVA.MC,Investmentin Financial Assets,
+2022,BBVA,BBVA.MC,Investmentin Financial Assets,
+2021,BBVA,BBVA.MC,Investmentin Financial Assets,
+2025,CaixaBank,CABK.MC,Investmentin Financial Assets,194131000000.0
+2024,CaixaBank,CABK.MC,Investmentin Financial Assets,178694000000.0
+2023,CaixaBank,CABK.MC,Investmentin Financial Assets,176094000000.0
+2022,CaixaBank,CABK.MC,Investmentin Financial Assets,172846000000.0
+2025,Santander,SAN.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2024,Santander,SAN.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2023,Santander,SAN.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2022,Santander,SAN.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2021,Santander,SAN.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2025,BBVA,BBVA.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2024,BBVA,BBVA.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2023,BBVA,BBVA.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2022,BBVA,BBVA.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2021,BBVA,BBVA.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,
+2025,CaixaBank,CABK.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,27018000000.0
+2024,CaixaBank,CABK.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,23746000000.0
+2023,CaixaBank,CABK.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,20625000000.0
+2022,CaixaBank,CABK.MC,Financial Assets Designatedas Fair Value Through Profitor Loss Total,19286000000.0
+2025,Santander,SAN.MC,Investmentsin Joint Venturesat Cost,
+2024,Santander,SAN.MC,Investmentsin Joint Venturesat Cost,
+2023,Santander,SAN.MC,Investmentsin Joint Venturesat Cost,
+2022,Santander,SAN.MC,Investmentsin Joint Venturesat Cost,
+2021,Santander,SAN.MC,Investmentsin Joint Venturesat Cost,
+2025,BBVA,BBVA.MC,Investmentsin Joint Venturesat Cost,
+2024,BBVA,BBVA.MC,Investmentsin Joint Venturesat Cost,
+2023,BBVA,BBVA.MC,Investmentsin Joint Venturesat Cost,
+2022,BBVA,BBVA.MC,Investmentsin Joint Venturesat Cost,
+2021,BBVA,BBVA.MC,Investmentsin Joint Venturesat Cost,
+2025,CaixaBank,CABK.MC,Investmentsin Joint Venturesat Cost,4000000.0
+2024,CaixaBank,CABK.MC,Investmentsin Joint Venturesat Cost,4000000.0
+2023,CaixaBank,CABK.MC,Investmentsin Joint Venturesat Cost,6000000.0
+2022,CaixaBank,CABK.MC,Investmentsin Joint Venturesat Cost,44000000.0
+2025,Santander,SAN.MC,Investmentsin Associatesat Cost,
+2024,Santander,SAN.MC,Investmentsin Associatesat Cost,
+2023,Santander,SAN.MC,Investmentsin Associatesat Cost,
+2022,Santander,SAN.MC,Investmentsin Associatesat Cost,
+2021,Santander,SAN.MC,Investmentsin Associatesat Cost,
+2025,BBVA,BBVA.MC,Investmentsin Associatesat Cost,
+2024,BBVA,BBVA.MC,Investmentsin Associatesat Cost,
+2023,BBVA,BBVA.MC,Investmentsin Associatesat Cost,
+2022,BBVA,BBVA.MC,Investmentsin Associatesat Cost,
+2021,BBVA,BBVA.MC,Investmentsin Associatesat Cost,
+2025,CaixaBank,CABK.MC,Investmentsin Associatesat Cost,1745000000.0
+2024,CaixaBank,CABK.MC,Investmentsin Associatesat Cost,1870000000.0
+2023,CaixaBank,CABK.MC,Investmentsin Associatesat Cost,1912000000.0
+2022,CaixaBank,CABK.MC,Investmentsin Associatesat Cost,2010000000.0
+2025,Santander,SAN.MC,Investment Properties,
+2024,Santander,SAN.MC,Investment Properties,
+2023,Santander,SAN.MC,Investment Properties,
+2022,Santander,SAN.MC,Investment Properties,
+2021,Santander,SAN.MC,Investment Properties,
+2025,BBVA,BBVA.MC,Investment Properties,
+2024,BBVA,BBVA.MC,Investment Properties,
+2023,BBVA,BBVA.MC,Investment Properties,
+2022,BBVA,BBVA.MC,Investment Properties,
+2021,BBVA,BBVA.MC,Investment Properties,
+2025,CaixaBank,CABK.MC,Investment Properties,884000000.0
+2024,CaixaBank,CABK.MC,Investment Properties,1263000000.0
+2023,CaixaBank,CABK.MC,Investment Properties,1423000000.0
+2022,CaixaBank,CABK.MC,Investment Properties,1597000000.0
+2025,Santander,SAN.MC,Buildings And Improvements,
+2024,Santander,SAN.MC,Buildings And Improvements,
+2023,Santander,SAN.MC,Buildings And Improvements,
+2022,Santander,SAN.MC,Buildings And Improvements,
+2021,Santander,SAN.MC,Buildings And Improvements,
+2025,BBVA,BBVA.MC,Buildings And Improvements,
+2024,BBVA,BBVA.MC,Buildings And Improvements,
+2023,BBVA,BBVA.MC,Buildings And Improvements,
+2022,BBVA,BBVA.MC,Buildings And Improvements,
+2021,BBVA,BBVA.MC,Buildings And Improvements,
+2025,CaixaBank,CABK.MC,Buildings And Improvements,2470000000.0
+2024,CaixaBank,CABK.MC,Buildings And Improvements,2359000000.0
+2023,CaixaBank,CABK.MC,Buildings And Improvements,2300000000.0
+2022,CaixaBank,CABK.MC,Buildings And Improvements,2090000000.0
+2025,Santander,SAN.MC,Land And Improvements,
+2024,Santander,SAN.MC,Land And Improvements,
+2023,Santander,SAN.MC,Land And Improvements,
+2022,Santander,SAN.MC,Land And Improvements,
+2021,Santander,SAN.MC,Land And Improvements,
+2025,BBVA,BBVA.MC,Land And Improvements,
+2024,BBVA,BBVA.MC,Land And Improvements,
+2023,BBVA,BBVA.MC,Land And Improvements,
+2022,BBVA,BBVA.MC,Land And Improvements,
+2021,BBVA,BBVA.MC,Land And Improvements,
+2025,CaixaBank,CABK.MC,Land And Improvements,3161000000.0
+2024,CaixaBank,CABK.MC,Land And Improvements,3143000000.0
+2023,CaixaBank,CABK.MC,Land And Improvements,3229000000.0
+2022,CaixaBank,CABK.MC,Land And Improvements,3383000000.0
+2025,Santander,SAN.MC,Taxes Receivable,
+2024,Santander,SAN.MC,Taxes Receivable,
+2023,Santander,SAN.MC,Taxes Receivable,
+2022,Santander,SAN.MC,Taxes Receivable,
+2021,Santander,SAN.MC,Taxes Receivable,
+2025,BBVA,BBVA.MC,Taxes Receivable,
+2024,BBVA,BBVA.MC,Taxes Receivable,
+2023,BBVA,BBVA.MC,Taxes Receivable,
+2022,BBVA,BBVA.MC,Taxes Receivable,
+2021,BBVA,BBVA.MC,Taxes Receivable,
+2025,CaixaBank,CABK.MC,Taxes Receivable,2843000000.0
+2024,CaixaBank,CABK.MC,Taxes Receivable,2827000000.0
+2023,CaixaBank,CABK.MC,Taxes Receivable,1793000000.0
+2022,CaixaBank,CABK.MC,Taxes Receivable,2160000000.0
